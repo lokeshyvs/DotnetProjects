@@ -540,11 +540,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\aws\\Core8WebApiProj\\Core8WebApiProj.csproj",
+      "projectUniqueName": "E:\\aws\\aws-.net-core\\Core8WebApiProj\\Core8WebApiProj.csproj",
       "projectName": "Core8WebApiProj",
-      "projectPath": "E:\\aws\\Core8WebApiProj\\Core8WebApiProj.csproj",
+      "projectPath": "E:\\aws\\aws-.net-core\\Core8WebApiProj\\Core8WebApiProj.csproj",
       "packagesPath": "C:\\Users\\lkbboyina\\.nuget\\packages\\",
-      "outputPath": "E:\\aws\\Core8WebApiProj\\obj\\",
+      "outputPath": "E:\\aws\\aws-.net-core\\Core8WebApiProj\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\lkbboyina\\AppData\\Roaming\\NuGet\\NuGet.Config"

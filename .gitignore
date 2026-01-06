@@ -1,0 +1,46 @@
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+nupkg/
+
+# Visual Studio Code
+.vscode
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Test results / reports
+Source/UI/SPA/CustomerPortal.UI/src/reports
+
+#ignorePackages
+packages/
+
+# Visual Studio 2015
+.vs/
+Source/APIs/IdentityServer.Web/identityserver4_log.txt
+Source/APIs/IdentityServer.Web/tempkey.rsa
+Source/APIs/DocumentBuilder.API/DocumentBuilder/ReportBuilder.exe.config
+
+*/TestResults
+*/TestResults/**
